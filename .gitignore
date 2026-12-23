@@ -1,0 +1,20 @@
+# Build artifacts
+build/
+overlay/build/
+*.o
+*.d
+*.elf
+*.nacp
+*.map
+*.nro
+*.ovl
+*.zip
+build_host_tests
+build_host_tests.exe
+build_test_export/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.tmp
+*.prev
